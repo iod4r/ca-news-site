@@ -413,9 +413,11 @@ a { color: inherit; }
    sur petit ecran ou elle tasserait le logo. */
 .site-head__tagline {
   margin: 0 0 0 auto;
-  font-size: 0.78rem;
-  font-style: italic;
+  font-family: var(--font-mono);
+  font-size: 0.66rem;
+  letter-spacing: 0.04em;
   color: var(--dust);
+  opacity: 0.8;
   white-space: nowrap;
 }
 @media (max-width: 40rem) {
