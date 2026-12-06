@@ -6,7 +6,7 @@
 ------------------------------------------------------------------- */
 
 :root {
-  --thumb: 128px;
+  --thumb: 200px;
   --paper:  #FAFAF8;
   --ink:    #12161C;
   --dust:   #6B7280;
@@ -45,7 +45,7 @@
    tient sur une ligne ; les resumes restent plafonnes a 42rem, autour de
    85 signes par ligne. */
 @media (min-width: 48rem) {
-  :root { --wrap: 56rem; }
+  :root { --wrap: 56rem; --thumb: 240px; }
 }
 
 @media (prefers-color-scheme: dark) {
